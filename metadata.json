@@ -1,0 +1,8 @@
+
+{
+  "name": "SUDO | Omar Badran Portfolio",
+  "description": "A high-end 3D developer portfolio for Omar 'SUDO' Badran, featuring interactive 3D elements, terminal-style UI, and Gemini-powered assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
